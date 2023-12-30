@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "rootDir": ".",
+    "target": "es2020",
+    "module": "commonjs",
+    "strict": true,
+    "strictNullChecks": false,
+    "strictPropertyInitialization": false,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./dist",
+    "resolveJsonModule": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@account": ["./src/core/account/index.ts"],
+      "@cmd": ["./src/core/command-log/index.ts"],
+      "@cooldown": ["./src/core/cooldown/index.ts"],
+      "@reminder": ["./src/core/reminder/index.ts"],
+      "@auth": ["./src/core/auth/index.ts"],
+      "@character": ["./src/core/character/index.ts"],
+      "@action": ["./src/core/action/index.ts"],
+      "@container": ["./src/container/index.ts"],
+      "@def-op": ["./src/core/deferred-operation/index.ts"],
+      "@settlement": ["./src/core/settlement/index.ts"],
+      "@infra": ["./src/infra/index.ts"],
+      "@shared": ["./src/shared/index.ts"],
+      "@types": ["./src/types/index.ts"]
+    },
+    "typeRoots": ["./node_modules/@types", "./typings"]
+  },
+  "include": ["./src", "./tests", "./scripts"]
+}

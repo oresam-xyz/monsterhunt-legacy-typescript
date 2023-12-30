@@ -1,0 +1,12 @@
+import { INetwork } from '@infra';
+import { container, containerTokens } from '@container';
+import { expect } from 'chai';
+import supertest from 'supertest';
+
+describe('account role controller', () => {
+  const network = container.get<INetwork>(containerTokens.network);
+  const request = supertest(network._app);
+  //  .set('Authorization', process.env.TEST_AUTH_TOKEN);
+
+  
+});

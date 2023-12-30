@@ -1,0 +1,26 @@
+services:
+  secconia:
+    container_name: backend
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ./config:/app/dist/config
+    ports:
+      - '172.19.0.1:5465:5465'
+      - '172.19.0.1:2497:2497'
+    environment:
+      - NODE_ENV=staging
+    labels:
+      - secconia-backend
+    depends_on:
+      - redis
+  redis:
+    image: redis:alpine
+    restart: always
+    volumes:
+      - '/home/cane/secconia/staging/redis-staging:/data'
+
+networks:
+  default:
+    external:
+      name: main

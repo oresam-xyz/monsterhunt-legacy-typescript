@@ -1,0 +1,16 @@
+export const accountTokens = {
+  mongoAccountMapper: 'Mongo_Account_Mapper',
+  mongoAccountRepo: 'Mongo_Account_Repo',
+  mongoAccountRoleTypeMapper: 'Mongo_Account_Role_Type_Mapper',
+  mongoAccountRoleTypeRepo: 'Mongo_Account_Role_Type_Repo',
+  mongoAccountRoleActionMapper: 'Mongo_Account_Role_Action_Mapper',
+  mongoAccountRoleActionRepo: 'Mongo_Account_Role_Action_Repo',
+  createAccountUseCase: 'Create_Account_UseCase',
+  getAccountRoleTypeUseCase: 'Account_Role_Type_UseCase',
+  getAccountRoleActionUseCase: 'Account_Role_Action_UseCase',
+  getAccountUseCase: 'Get_Account_UseCase',
+  updateAccountSettingUseCase: 'Update_Account_Setting_UseCase',
+  requestAccountDeletionUseCase: 'Request_Account_Deletion_UseCase',
+  cancelAccountDeleteRequestUseCase: 'Cancel_Account_Delete_Request_UseCase',
+  anonymizeAccountUseCase: 'Anonymize_Account_UseCase',
+};

@@ -1,0 +1,8 @@
+node_modules
+./config
+*.env
+dist
+.vscode
+.nyc_output
+coverage
+test.ts
